@@ -1,0 +1,1650 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>陕西七件 — 文创纪念品设计 · 甘宇 GANYU</title>
+  <meta name="description" content="为陕西省汉中市铁塔有限公司设计的七款金属纪念品：牦牛、熊猫、观光塔、朱鹮、金丝猴、汉中地图与古建楼阁。前期概念与元素设计、最终效果图与产品目录。目前停在亚克力打样阶段，未进入量产，页面含设计效果图与打样实拍。" />
+  <meta name="theme-color" content="#faf9f6" />
+  <meta property="og:title" content="陕西七件 — 文创纪念品设计 · 甘宇 GANYU" />
+  <meta property="og:description" content="七款金属纪念品，从高原、秦岭、湿地、山林、地理与古建中取形。目前停在亚克力打样阶段，未进入量产。" />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://2188195028-crypto.github.io/ganyu-portfolio/assets/tower-cover.webp" />
+  <!-- 主题：陕西七件 · 金属珐琅纪念品项目页 · 暖白/墨黑/黄铜 · 甘宇 GANYU · 2026-10-18 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&family=Noto+Sans+SC:wght@400;700;900&display=swap" rel="stylesheet" />
+  <script>document.documentElement.classList.add('js');</script>
+  <style>
+    /* ============ 设计令牌 ============ */
+    :root {
+      --bg: #faf9f6;
+      --ink: #0a0a0a;
+      --paper: #ffffff;
+      --cream: #f5f5ec;
+      --muted: #5f5f58;
+      --brass: #8a6535;
+      --brass-deep: #6b4a26;
+      --brass-light: #c9a26b;
+      --line: rgba(10, 10, 10, .9);
+      --line-soft: rgba(10, 10, 10, .18);
+      --line-dark: rgba(245, 245, 236, .2);
+      --muted-dark: rgba(245, 245, 236, .66);
+      --font-display: "Archivo Black", "Noto Sans SC", sans-serif;
+      --font-body: "Space Grotesk", "Noto Sans SC", sans-serif;
+      --font-cn: "Noto Sans SC", sans-serif;
+      --pad: clamp(20px, 5vw, 80px);
+      --max: 1400px;
+    }
+
+    /* ============ 基础 ============ */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-body);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; }
+    button { font: inherit; color: inherit; }
+    :focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+    ::selection { background: var(--brass); color: var(--cream); }
+    #top { scroll-margin-top: 60px; }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      z-index: 100;
+      background: var(--ink);
+      color: var(--cream);
+      padding: 12px 18px;
+      font-size: 12px;
+      letter-spacing: .12em;
+      text-decoration: none;
+    }
+    .skip-link:focus { left: 16px; top: 12px; }
+
+    .pad-x {
+      padding-left: max(var(--pad), calc((100% - var(--max)) / 2));
+      padding-right: max(var(--pad), calc((100% - var(--max)) / 2));
+    }
+
+    .kicker {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 10px;
+      line-height: 1.5;
+      letter-spacing: .26em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .kicker::before {
+      content: "";
+      flex: none;
+      width: 7px;
+      height: 7px;
+      background: var(--brass);
+    }
+
+    /* ============ 顶栏 ============ */
+    .site-header {
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 max(var(--pad), calc((100% - var(--max)) / 2));
+      border-bottom: 1px solid var(--line);
+      position: sticky;
+      top: 0;
+      background: var(--bg);
+      z-index: 20;
+    }
+    .logo {
+      font-family: var(--font-display);
+      font-size: 17px;
+      line-height: 1;
+      letter-spacing: .32em;
+      text-decoration: none;
+    }
+    .nav { display: flex; align-items: center; gap: clamp(16px, 3vw, 40px); }
+    .nav a {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      font-size: 12px;
+      letter-spacing: .16em;
+      text-decoration: none;
+    }
+    .nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 8px;
+      width: 100%;
+      height: 1px;
+      background: var(--ink);
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform .3s ease;
+    }
+    .nav a:hover::after,
+    .nav a:focus-visible::after { transform: scaleX(1); transform-origin: left; }
+
+    /* ============ 项目首屏 ============ */
+    .masthead {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(240px, 300px);
+      gap: clamp(32px, 6vw, 96px);
+      align-items: stretch;
+      padding-top: clamp(44px, 7vh, 86px);
+      padding-bottom: clamp(50px, 8vh, 96px);
+      border-bottom: 1px solid var(--line);
+    }
+    .masthead-main {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: clamp(40px, 6vh, 72px);
+      min-width: 0;
+    }
+    .masthead-head { min-width: 0; }
+    .masthead-title {
+      margin-top: clamp(22px, 3vh, 34px);
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: clamp(64px, 9.5vw, 128px);
+      line-height: 1.02;
+      letter-spacing: -.02em;
+    }
+    .masthead-title .line { display: block; overflow: hidden; }
+    .masthead-title .line > span { display: block; }
+    .masthead-lead {
+      max-width: 54ch;
+      margin-top: clamp(20px, 3vh, 30px);
+      font-family: var(--font-cn);
+      font-size: clamp(14px, 1.1vw, 16px);
+      line-height: 1.95;
+      color: var(--muted);
+    }
+
+    .hero-plate {
+      margin: 0;
+      align-self: stretch;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      min-width: 0;
+    }
+    .plate-frame {
+      border: 1px solid var(--line);
+      border-top: 2px solid var(--brass);
+      background: var(--paper);
+      overflow: hidden;
+    }
+    .plate-frame img { width: 100%; height: auto; }
+    .plate-caption {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--line-soft);
+      font-size: 10px;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .plate-detail {
+      margin-top: 6px;
+      font-family: var(--font-cn);
+      font-size: 11px;
+      letter-spacing: .06em;
+      color: var(--ink);
+      text-align: right;
+    }
+
+    .meta-list { max-width: 760px; border-top: 1px solid var(--line); }
+    .meta-list > div {
+      display: grid;
+      grid-template-columns: 88px 1fr;
+      gap: 20px;
+      padding: 11px 0;
+      border-bottom: 1px solid var(--line-soft);
+    }
+    .meta-list dt {
+      padding-top: 2px;
+      font-size: 10px;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .meta-list dd {
+      font-family: var(--font-cn);
+      font-size: 13px;
+      line-height: 1.7;
+    }
+    .status-mark {
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      margin-right: 8px;
+      background: var(--brass);
+      vertical-align: 1px;
+    }
+
+    /* ============ 七款展示（展柜） ============ */
+    .showcase {
+      background: var(--bg);
+      color: var(--ink);
+      border-bottom: 1px solid var(--line);
+      scroll-margin-top: 60px;
+    }
+    .showcase-inner {
+      padding-top: clamp(56px, 9vh, 100px);
+      padding-bottom: clamp(56px, 9vh, 100px);
+    }
+    .showcase-head {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(260px, 380px);
+      gap: clamp(24px, 5vw, 72px);
+      align-items: end;
+      margin-bottom: clamp(36px, 6vh, 64px);
+      padding-bottom: clamp(24px, 4vh, 40px);
+      border-bottom: 1px solid var(--line);
+    }
+    .showcase-head h2,
+    .catalog-head h2,
+    .sample-head h2,
+    .notes-copy h2 {
+      margin-top: 14px;
+      font-family: var(--font-display);
+      font-weight: 400;
+      font-size: clamp(30px, 4.2vw, 58px);
+      line-height: 1.1;
+      letter-spacing: -.01em;
+    }
+    .showcase-intro {
+      max-width: 38ch;
+      font-family: var(--font-cn);
+      font-size: clamp(13px, 1vw, 15px);
+      line-height: 1.9;
+      color: var(--muted);
+    }
+    .showcase-body {
+      display: grid;
+      grid-template-columns: minmax(300px, .82fr) minmax(0, 1.18fr);
+      gap: clamp(32px, 5vw, 72px);
+      align-items: start;
+    }
+
+    /* 左侧名称列表（tablist） */
+    .set-list {
+      display: flex;
+      flex-direction: column;
+      border-bottom: 1px solid var(--line-soft);
+    }
+    .set-item {
+      position: relative;
+      display: grid;
+      grid-template-columns: 34px 1fr auto;
+      align-items: center;
+      gap: 14px;
+      width: 100%;
+      min-height: 66px;
+      padding: 12px 12px 12px 16px;
+      border: 0;
+      border-top: 1px solid var(--line-soft);
+      background: transparent;
+      color: var(--muted);
+      text-align: left;
+      cursor: pointer;
+      transition: background-color .3s ease, color .3s ease, padding-left .3s ease;
+    }
+    .set-item::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: var(--brass);
+      transform: scaleY(0);
+      transform-origin: top;
+      transition: transform .35s ease;
+    }
+    .set-item:hover { background: rgba(10, 10, 10, .03); color: var(--ink); }
+    .set-item.is-active {
+      padding-left: 20px;
+      background: rgba(10, 10, 10, .05);
+      color: var(--ink);
+    }
+    .set-item.is-active::before { transform: scaleY(1); }
+    .set-no {
+      font-size: 11px;
+      letter-spacing: .12em;
+      font-variant-numeric: tabular-nums;
+    }
+    .set-item.is-active .set-no { color: var(--brass); }
+    .set-main { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+    .set-name {
+      font-family: var(--font-cn);
+      font-weight: 700;
+      font-size: 17px;
+      line-height: 1.2;
+      transition: font-size .3s ease;
+    }
+    .set-item.is-active .set-name { font-size: 23px; }
+    .set-cat {
+      font-size: 9px;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      opacity: .72;
+    }
+    .set-size {
+      font-size: 10px;
+      letter-spacing: .08em;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+    .set-item.is-active .set-size { color: var(--muted); }
+    .set-foot {
+      max-width: 38ch;
+      margin-top: 22px;
+      font-family: var(--font-cn);
+      font-size: 12px;
+      line-height: 1.8;
+      color: var(--muted);
+    }
+
+    /* 右侧展柜 */
+    .stage-wrap { min-width: 0; }
+    .stage-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 44px;
+      margin-bottom: 12px;
+    }
+    .stage-count {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 10px;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .stage-count b {
+      font-size: 13px;
+      font-weight: 400;
+      letter-spacing: .08em;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+    }
+    .stage-dot { flex: none; width: 7px; height: 7px; background: var(--brass); }
+    .stage-note { color: var(--muted); margin-left: 6px; }
+
+    .stage {
+      position: relative;
+      height: clamp(460px, 62vh, 640px);
+      overflow: hidden;
+      background: var(--paper);
+      border: 1px solid var(--line);
+    }
+    .stage-track {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      transform: translate3d(0, calc(var(--slide, 0) * -100%), 0);
+      transition: transform .8s cubic-bezier(.22, .75, .2, 1);
+      will-change: transform;
+    }
+    .slide {
+      flex: 0 0 100%;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      min-height: 0;
+      background: var(--paper);
+      color: var(--ink);
+    }
+    .slide-plate {
+      position: relative;
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: clamp(18px, 3vw, 38px);
+      overflow: hidden;
+    }
+    .slide-plate img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    .slide-cap {
+      flex: none;
+      min-height: 112px;
+      padding: 16px clamp(18px, 2.5vw, 28px) 18px;
+      border-top: 1px solid var(--line-soft);
+      background: var(--paper);
+    }
+    .slide-cap-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .slide-cap h3 {
+      font-family: var(--font-cn);
+      font-weight: 900;
+      font-size: 22px;
+      line-height: 1.2;
+    }
+    .cap-size {
+      flex: none;
+      font-size: 10px;
+      letter-spacing: .12em;
+      color: var(--muted);
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+    .slide-cap p {
+      max-width: 62ch;
+      margin-top: 6px;
+      font-family: var(--font-cn);
+      font-size: 12.5px;
+      line-height: 1.75;
+      color: var(--muted);
+    }
+
+    .stage-ruler {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 6px;
+      margin-top: 14px;
+    }
+    .ruler-seg { height: 2px; overflow: hidden; background: rgba(10, 10, 10, .14); }
+    .ruler-seg i {
+      display: block;
+      height: 100%;
+      background: var(--brass);
+      transform: scaleX(0);
+      transform-origin: left center;
+    }
+    .stage-hint {
+      display: flex;
+      justify-content: flex-end;
+      gap: 16px;
+      margin-top: 12px;
+      font-family: var(--font-cn);
+      font-size: 10px;
+      letter-spacing: .08em;
+      color: var(--muted);
+    }
+
+    /* ============ 产品目录 ============ */
+    .catalog {
+      padding-top: clamp(64px, 10vh, 120px);
+      padding-bottom: clamp(64px, 10vh, 120px);
+      scroll-margin-top: 60px;
+    }
+    .catalog-head {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(240px, 340px);
+      gap: clamp(24px, 5vw, 72px);
+      align-items: end;
+      margin-bottom: clamp(32px, 5vh, 52px);
+    }
+    .catalog-lead {
+      max-width: 36ch;
+      font-family: var(--font-cn);
+      font-size: 13px;
+      line-height: 1.85;
+      color: var(--muted);
+    }
+    .catalog-grid {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      border-top: 1px solid var(--line);
+      border-left: 1px solid var(--line);
+    }
+    .catalog-item {
+      min-width: 0;
+      padding: clamp(12px, 1.6vw, 20px);
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      background: var(--bg);
+    }
+    .catalog-img {
+      aspect-ratio: 4 / 3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: clamp(10px, 1.4vw, 18px);
+      overflow: hidden;
+      border: 1px solid var(--line-soft);
+      background: var(--paper);
+    }
+    .catalog-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    .catalog-meta {
+      display: grid;
+      grid-template-columns: 24px 1fr;
+      gap: 4px 10px;
+      align-items: baseline;
+      margin-top: 14px;
+    }
+    .catalog-no {
+      grid-row: 1 / 3;
+      font-size: 10px;
+      letter-spacing: .1em;
+      color: var(--brass);
+      font-variant-numeric: tabular-nums;
+    }
+    .catalog-meta h3 {
+      font-family: var(--font-cn);
+      font-weight: 700;
+      font-size: 15px;
+      line-height: 1.3;
+    }
+    .catalog-size {
+      font-size: 10px;
+      letter-spacing: .08em;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+    .catalog-design-note {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+      padding: clamp(18px, 2.2vw, 28px);
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      background: var(--bg);
+    }
+    .catalog-design-note > p:not(.kicker) {
+      max-width: 32ch;
+      font-family: var(--font-cn);
+      font-size: 12.5px;
+      line-height: 1.9;
+      color: var(--muted);
+    }
+
+    /* ============ 打样实拍 ============ */
+    .sample {
+      padding-top: clamp(64px, 10vh, 120px);
+      padding-bottom: clamp(64px, 10vh, 120px);
+      border-top: 1px solid var(--line);
+      scroll-margin-top: 60px;
+    }
+    .sample-head {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(240px, 340px);
+      gap: clamp(24px, 5vw, 72px);
+      align-items: end;
+      margin-bottom: clamp(32px, 5vh, 52px);
+    }
+    .sample-lead {
+      max-width: 36ch;
+      font-family: var(--font-cn);
+      font-size: 13px;
+      line-height: 1.85;
+      color: var(--muted);
+    }
+    .sample-hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: clamp(20px, 3vw, 44px);
+      align-items: stretch;
+      margin-bottom: clamp(20px, 3vw, 36px);
+    }
+    .sample-hero-fig {
+      margin: 0;
+      border: 1px solid var(--line);
+      background: var(--paper);
+      display: flex;
+      flex-direction: column;
+    }
+    .sample-hero-frame {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: clamp(10px, 1.4vw, 18px);
+      overflow: hidden;
+      background: var(--paper);
+    }
+    .sample-hero-frame img {
+      width: 100%;
+      height: 100%;
+      max-height: 640px;
+      object-fit: contain;
+    }
+    .sample-hero-cap {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px clamp(12px, 1.6vw, 18px);
+      border-top: 1px solid var(--line);
+      font-size: 10px;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+    .sample-hero-side {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+      padding: clamp(18px, 2.4vw, 32px);
+      border: 1px solid var(--line);
+      background: var(--bg);
+    }
+    .sample-hero-side .kicker { font-size: 10.8px; }
+    .sample-hero-side .kicker::before { width: 7px; height: 7px; }
+    .sample-hero-side h3 {
+      margin-top: 14px;
+      font-family: var(--font-cn);
+      font-weight: 900;
+      font-size: clamp(24px, 2.65vw, 38px);
+      line-height: 1.25;
+    }
+    .sample-hero-side > p {
+      max-width: 34ch;
+      font-family: var(--font-cn);
+      font-size: 14px;
+      line-height: 1.92;
+      color: var(--muted);
+    }
+    .sample-facts {
+      list-style: none;
+      border-top: 1px solid var(--line);
+    }
+    .sample-facts li {
+      display: grid;
+      grid-template-columns: 82px 1fr;
+      gap: 12px;
+      padding: 11px 0;
+      border-bottom: 1px solid var(--line-soft);
+      font-family: var(--font-cn);
+      font-size: 13.5px;
+      line-height: 1.68;
+    }
+    .sample-facts span {
+      font-family: var(--font-body);
+      font-size: 10.8px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--brass);
+      padding-top: 3px;
+    }
+    .sample-facts .nw { font-weight: inherit; white-space: nowrap; }
+    @media (max-width: 620px) {
+      .sample-facts li { grid-template-columns: 68px 1fr; gap: 10px; }
+    }
+    .sample-grid {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      border-top: 1px solid var(--line);
+      border-left: 1px solid var(--line);
+    }
+    .sample-item {
+      min-width: 0;
+      padding: clamp(12px, 1.6vw, 20px);
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      background: var(--bg);
+    }
+    .sample-img {
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      border: 1px solid var(--line-soft);
+      background: var(--paper);
+    }
+    .sample-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .6s cubic-bezier(.2, .7, .2, 1);
+    }
+    .sample-item:hover .sample-img img { transform: scale(1.04); }
+    .sample-item.is-portrait .sample-img img { object-fit: contain; }
+    .sample-meta {
+      display: grid;
+      grid-template-columns: 24px 1fr;
+      gap: 4px 10px;
+      align-items: baseline;
+      margin-top: 14px;
+    }
+    .sample-no {
+      grid-row: 1 / 3;
+      font-size: 10px;
+      letter-spacing: .1em;
+      color: var(--brass);
+      font-variant-numeric: tabular-nums;
+    }
+    .sample-meta h3 {
+      font-family: var(--font-cn);
+      font-weight: 700;
+      font-size: 15px;
+      line-height: 1.3;
+    }
+    .sample-size {
+      font-size: 10px;
+      letter-spacing: .08em;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+    .sample-note {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+      padding: clamp(18px, 2.2vw, 28px);
+      border-right: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      background: var(--bg);
+    }
+    .sample-note > p:not(.kicker) {
+      max-width: 32ch;
+      font-family: var(--font-cn);
+      font-size: 12.5px;
+      line-height: 1.9;
+      color: var(--muted);
+    }
+    @media (max-width: 1100px) {
+      .sample-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .sample-note { grid-column: span 2; }
+    }
+    @media (max-width: 900px) {
+      .sample-head { grid-template-columns: 1fr; gap: 18px; }
+      .sample-lead { max-width: 52ch; }
+    }
+    @media (max-width: 820px) {
+      .sample-hero { grid-template-columns: 1fr; }
+      .sample-hero-frame img { max-height: 560px; }
+    }
+    @media (max-width: 620px) {
+      .sample-head { grid-template-columns: 1fr; gap: 16px; }
+      .sample-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .sample-note { grid-column: span 1; }
+    }
+    @media (max-width: 520px) {
+      .sample-grid { grid-template-columns: 1fr; }
+    }
+
+    /* ============ 项目说明 ============ */
+    .notes {
+      padding-top: clamp(64px, 10vh, 120px);
+      padding-bottom: clamp(64px, 10vh, 120px);
+      border-top: 1px solid var(--line);
+      scroll-margin-top: 60px;
+    }
+    .notes-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(280px, .65fr);
+      gap: clamp(40px, 7vw, 100px);
+      align-items: start;
+    }
+    .notes-copy > p:not(.kicker) {
+      max-width: 60ch;
+      margin-bottom: 18px;
+      font-family: var(--font-cn);
+      font-size: clamp(14px, 1.05vw, 16px);
+      line-height: 2;
+      color: var(--muted);
+    }
+    .notes-copy > p:not(.kicker):last-child { margin-bottom: 0; }
+    .notes-copy h2 { margin-bottom: clamp(22px, 3vh, 32px); }
+    .pull-quote {
+      max-width: 34ch;
+      margin: clamp(26px, 4vh, 38px) 0;
+      padding-left: clamp(16px, 2vw, 24px);
+      border-left: 2px solid var(--brass);
+      font-family: var(--font-cn);
+      font-size: clamp(17px, 1.5vw, 22px);
+      line-height: 1.8;
+      color: var(--ink);
+    }
+    .notes-side { display: flex; flex-direction: column; gap: clamp(26px, 4vh, 40px); }
+    .note-block { border-top: 1px solid var(--line); padding-top: 18px; }
+    .note-block h3 {
+      margin-bottom: 14px;
+      font-size: 10px;
+      font-weight: 400;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .note-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .note-list li {
+      position: relative;
+      padding-left: 14px;
+      font-family: var(--font-cn);
+      font-size: 13px;
+      line-height: 1.8;
+      color: var(--muted);
+    }
+    .note-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: .72em;
+      width: 5px;
+      height: 5px;
+      background: var(--brass);
+    }
+    .status-block {
+      padding: clamp(22px, 2.5vw, 30px);
+      border-top: 0;
+      background: var(--brass-deep);
+      color: var(--cream);
+    }
+    .status-block h3 { color: var(--muted-dark); }
+    .status-big {
+      font-family: var(--font-cn);
+      font-weight: 900;
+      font-size: clamp(24px, 2.2vw, 30px);
+      line-height: 1.2;
+    }
+    .status-sub {
+      margin-top: 8px;
+      font-family: var(--font-cn);
+      font-size: 13px;
+      line-height: 1.7;
+      color: rgba(245, 245, 236, .72);
+    }
+    .status-note {
+      margin-top: 16px;
+      padding-top: 12px;
+      border-top: 1px solid var(--line-dark);
+      font-family: var(--font-cn);
+      font-size: 11px;
+      line-height: 1.7;
+      color: rgba(245, 245, 236, .68);
+    }
+    .next-list { list-style: none; }
+    .next-list li {
+      display: grid;
+      grid-template-columns: 26px 1fr;
+      gap: 10px;
+      padding: 11px 0;
+      border-top: 1px solid var(--line-soft);
+    }
+    .next-list li:first-child { border-top: 0; padding-top: 0; }
+    .next-no {
+      font-size: 10px;
+      letter-spacing: .08em;
+      color: var(--brass);
+      padding-top: 3px;
+      font-variant-numeric: tabular-nums;
+    }
+    .next-list strong {
+      display: block;
+      font-family: var(--font-cn);
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1.5;
+    }
+    .next-list p {
+      margin-top: 3px;
+      font-family: var(--font-cn);
+      font-size: 12px;
+      line-height: 1.7;
+      color: var(--muted);
+    }
+
+    /* ============ 返回 ============ */
+    .back-band { padding-top: clamp(28px, 4vh, 44px); padding-bottom: clamp(28px, 4vh, 44px); border-top: 1px solid var(--line); }
+    .back-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      min-height: 64px;
+      padding: 0 clamp(16px, 2vw, 24px);
+      border: 1px solid var(--line);
+      font-size: 12px;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: background-color .3s ease, color .3s ease;
+    }
+    .back-link:hover,
+    .back-link:focus-visible { background: var(--ink); color: var(--cream); }
+    .back-meta { font-size: 10px; letter-spacing: .14em; color: var(--muted); }
+    .back-link:hover .back-meta,
+    .back-link:focus-visible .back-meta { color: rgba(245, 245, 236, .66); }
+
+    /* ============ 页脚 ============ */
+    .site-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 14px 40px;
+      padding: 40px max(var(--pad), calc((100% - var(--max)) / 2));
+      border-top: 1px solid var(--line);
+      font-size: 12px;
+      letter-spacing: .12em;
+      color: var(--muted);
+    }
+    .site-footer a { text-decoration: none; }
+    .site-footer a:hover { color: var(--ink); }
+
+    /* ============ 入场动效 ============ */
+    @keyframes plate-drop { to { opacity: 1; transform: translateY(0); } }
+    @keyframes item-in { to { opacity: 1; transform: none; } }
+    @keyframes stage-in { to { opacity: 1; transform: none; } }
+    .js .hero-plate {
+      opacity: 0;
+      transform: translateY(-24px);
+      animation: plate-drop 1.05s cubic-bezier(.18, .89, .32, 1.06) .3s both;
+    }
+    .js .set-item { opacity: 0; transform: translateY(10px); }
+    .js .stage-wrap { opacity: 0; transform: translateY(18px); }
+    .showcase.is-live .set-item {
+      animation: item-in .5s ease both;
+      animation-delay: calc(var(--i) * 55ms + .1s);
+    }
+    .showcase.is-live .stage-wrap {
+      animation: stage-in .7s cubic-bezier(.16, .84, .3, 1) .12s both;
+    }
+
+    /* ============ 响应式 ============ */
+    @media (max-width: 1100px) {
+      .showcase-body {
+        grid-template-columns: minmax(260px, .9fr) minmax(0, 1.1fr);
+        gap: 32px;
+      }
+      .set-name { font-size: 16px; }
+      .set-item.is-active .set-name { font-size: 20px; }
+      .stage { height: clamp(440px, 60vh, 560px); }
+      .catalog-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .catalog-design-note { grid-column: span 2; }
+    }
+
+    @media (max-width: 900px) {
+      .masthead {
+        grid-template-columns: minmax(0, 1fr) minmax(220px, 280px);
+        gap: 36px;
+      }
+      .masthead-title { font-size: clamp(58px, 11vw, 96px); }
+      .showcase-head { grid-template-columns: 1fr; gap: 18px; }
+      .showcase-intro { max-width: 52ch; }
+      .notes-grid { grid-template-columns: 1fr; gap: 48px; }
+    }
+
+    @media (max-width: 820px) {
+      .showcase-body { grid-template-columns: 1fr; }
+      .set-list {
+        flex-direction: row;
+        overflow-x: auto;
+        border-top: 1px solid var(--line-soft);
+        border-bottom: 1px solid var(--line-soft);
+        scrollbar-width: none;
+      }
+      .set-list::-webkit-scrollbar { display: none; }
+      .set-item {
+        flex: 0 0 auto;
+        grid-template-columns: 24px auto;
+        gap: 8px;
+        width: auto;
+        min-height: 56px;
+        padding: 10px 16px;
+        border-top: 0;
+        border-right: 1px solid var(--line-soft);
+      }
+      .set-item::before {
+        top: auto;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        width: auto;
+        height: 2px;
+        transform: scaleX(0);
+        transform-origin: left;
+      }
+      .set-item.is-active { padding-left: 16px; }
+      .set-item.is-active::before { transform: scaleX(1); }
+      .set-name { font-size: 14px; white-space: nowrap; }
+      .set-item.is-active .set-name { font-size: 15px; }
+      .set-cat, .set-size, .set-foot { display: none; }
+      .stage { height: clamp(380px, 78vw, 540px); }
+      .stage-hint { display: none; }
+    }
+
+    @media (max-width: 620px) {
+      .masthead { grid-template-columns: 1fr; gap: 36px; }
+      .masthead-main { display: block; }
+      .masthead-title { font-size: clamp(56px, 17vw, 88px); }
+      .meta-list { margin-top: 32px; }
+      .hero-plate { max-width: 240px; }
+      .showcase-head h2, .catalog-head h2, .notes-copy h2 { font-size: clamp(28px, 7.5vw, 40px); }
+      .catalog-head { grid-template-columns: 1fr; gap: 16px; }
+      .catalog-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .catalog-design-note { grid-column: span 1; }
+      .nav .nav-aux { display: none; }
+    }
+
+    @media (max-width: 520px) {
+      .catalog-grid { grid-template-columns: 1fr; }
+      .stage-count { flex-wrap: wrap; }
+    }
+
+    @media (max-width: 380px) {
+      .meta-list > div { grid-template-columns: 78px 1fr; gap: 14px; }
+    }
+
+    /* ============ 减弱动效 ============ */
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      .js .hero-plate,
+      .js .set-item,
+      .js .stage-wrap { transform: none !important; opacity: 1 !important; }
+      .stage-track { transition: none !important; }
+      .stage-ruler { display: none; }
+    }
+  </style>
+  <link rel="stylesheet" href="assets/page-motion.css" />
+  <script src="assets/page-motion.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#top">跳到主要内容</a>
+
+  <!-- 顶栏 -->
+  <header class="site-header">
+    <a class="logo" href="index.html">GANYU</a>
+    <nav class="nav" aria-label="项目导航">
+      <a class="nav-aux" href="#set">七款</a>
+      <a class="nav-aux" href="#sample">实拍</a>
+      <a class="nav-aux" href="#notes">说明</a>
+      <a href="index.html#works">← 作品集</a>
+    </nav>
+  </header>
+
+  <main id="top" tabindex="-1">
+    <!-- 项目首屏 -->
+    <section class="masthead pad-x" aria-labelledby="project-title">
+      <div class="masthead-main">
+        <div class="masthead-head">
+          <p class="kicker">CLIENT PROJECT · 2026 · 亚克力打样</p>
+          <h1 class="masthead-title flip-title" id="project-title">
+            <span class="line"><span class="flip-line">陕西</span></span>
+            <span class="line"><span class="flip-line">七件</span></span>
+          </h1>
+          <p class="masthead-lead">
+            为陕西省汉中市铁塔有限公司设计的七款金属纪念品。主题从高原、秦岭、湿地、
+            山林、地理与古建中取形；项目目前停在亚克力打样阶段，未进入量产。
+          </p>
+        </div>
+
+        <dl class="meta-list">
+          <div><dt>客户</dt><dd>陕西省汉中市铁塔有限公司</dd></div>
+          <div><dt>我的工作</dt><dd>前期概念与元素设计 · 最终效果图与产品目录</dd></div>
+          <div><dt>材质设定</dt><dd>金属基底 · 珐琅填色 · 暖金描边</dd></div>
+          <div><dt>状态</dt><dd><span class="status-mark" aria-hidden="true"></span>亚克力打样阶段 · 未进入量产</dd></div>
+        </dl>
+      </div>
+
+      <figure class="hero-plate">
+        <div class="plate-frame">
+          <img src="assets/tower/tower-portrait.webp" width="360" height="714"
+               alt="观光塔纪念品设计效果图：金色塔身立在深色底座上，塔身带蓝色标识" />
+        </div>
+        <figcaption class="plate-caption">
+          <span>PLATE 03 / 07</span>
+          <span>数字效果图</span>
+        </figcaption>
+        <p class="plate-detail">观光塔 · 4.3 × 15.0 cm</p>
+      </figure>
+    </section>
+
+    <!-- 七款展示：左侧文字高亮 + 右侧垂直滑动 -->
+    <section class="showcase" id="set" aria-labelledby="set-title">
+      <div class="showcase-inner pad-x">
+        <header class="showcase-head">
+          <div>
+            <p class="kicker">THE SET · 七款</p>
+            <h2 id="set-title">七个符号，一套语言</h2>
+          </div>
+          <p class="showcase-intro">
+            七款都在这里。它会自己向前走；你也可以选择其中一件，或随时停下。
+            每一款都从一个地域符号开始，落到一件可收藏的金属小物。
+          </p>
+        </header>
+
+        <div class="showcase-body">
+          <!-- 名称列表 -->
+          <div class="set-list" id="setList" role="tablist" aria-label="七款纪念品" aria-orientation="vertical">
+            <button class="set-item is-active" id="tab-yak" type="button" role="tab"
+                    aria-selected="true" aria-controls="stage" tabindex="0" data-index="0" style="--i:0">
+              <span class="set-no">01</span>
+              <span class="set-main"><span class="set-name">牦牛</span><span class="set-cat">高原 · YAK</span></span>
+              <span class="set-size">4.5 × 5.1 cm</span>
+            </button>
+            <button class="set-item" id="tab-panda" type="button" role="tab"
+                    aria-selected="false" aria-controls="stage" tabindex="-1" data-index="1" style="--i:1">
+              <span class="set-no">02</span>
+              <span class="set-main"><span class="set-name">熊猫</span><span class="set-cat">秦岭 · PANDA</span></span>
+              <span class="set-size">4.0 × 3.2 cm</span>
+            </button>
+            <button class="set-item" id="tab-tower" type="button" role="tab"
+                    aria-selected="false" aria-controls="stage" tabindex="-1" data-index="2" style="--i:2">
+              <span class="set-no">03</span>
+              <span class="set-main"><span class="set-name">观光塔</span><span class="set-cat">城市 · TOWER</span></span>
+              <span class="set-size">4.3 × 15.0 cm</span>
+            </button>
+            <button class="set-item" id="tab-ibis" type="button" role="tab"
+                    aria-selected="false" aria-controls="stage" tabindex="-1" data-index="3" style="--i:3">
+              <span class="set-no">04</span>
+              <span class="set-main"><span class="set-name">朱鹮</span><span class="set-cat">湿地 · IBIS</span></span>
+              <span class="set-size">4.6 × 6.3 cm</span>
+            </button>
+            <button class="set-item" id="tab-monkey" type="button" role="tab"
+                    aria-selected="false" aria-controls="stage" tabindex="-1" data-index="4" style="--i:4">
+              <span class="set-no">05</span>
+              <span class="set-main"><span class="set-name">金丝猴</span><span class="set-cat">山林 · MONKEY</span></span>
+              <span class="set-size">4.5 × 6.3 cm</span>
+            </button>
+            <button class="set-item" id="tab-map" type="button" role="tab"
+                    aria-selected="false" aria-controls="stage" tabindex="-1" data-index="5" style="--i:5">
+              <span class="set-no">06</span>
+              <span class="set-main"><span class="set-name">汉中地图</span><span class="set-cat">地理 · MAP</span></span>
+              <span class="set-size">16.0 × 9.5 × 3.5 cm</span>
+            </button>
+            <button class="set-item" id="tab-building" type="button" role="tab"
+                    aria-selected="false" aria-controls="stage" tabindex="-1" data-index="6" style="--i:6">
+              <span class="set-no">07</span>
+              <span class="set-main"><span class="set-name">古建楼阁</span><span class="set-cat">古建 · PAVILION</span></span>
+              <span class="set-size">1.5 × 3.5 cm</span>
+            </button>
+          </div>
+
+          <!-- 展柜 -->
+          <div class="stage-wrap">
+            <div class="stage-top">
+              <p class="stage-count">
+                <span class="stage-dot" aria-hidden="true"></span>
+                <span>PLATE <b id="stageNow">01</b> / 07</span>
+                <span class="stage-note">数字效果图</span>
+              </p>
+            </div>
+
+            <div class="stage" id="stage" role="tabpanel" aria-labelledby="tab-yak" tabindex="0">
+              <div class="stage-track" id="stageTrack">
+                <figure class="slide is-active" data-index="0" aria-hidden="false">
+                  <div class="slide-plate">
+                    <img src="assets/tower/yak.webp" width="1100" height="736" loading="eager"
+                         alt="牦牛纪念品设计效果图：金色牦牛站在深色山岩上" />
+                  </div>
+                  <figcaption class="slide-cap">
+                    <div class="slide-cap-row"><h3>牦牛</h3><span class="cap-size">4.5 × 5.1 cm</span></div>
+                    <p>金色牦牛压低重心站在深色岩座上，弯角与厚毛用同一层暖金勾边。</p>
+                  </figcaption>
+                </figure>
+
+                <figure class="slide" data-index="1" aria-hidden="true">
+                  <div class="slide-plate">
+                    <img src="assets/tower/panda.webp" width="1100" height="736" loading="eager"
+                         alt="熊猫纪念品设计效果图：黑白熊猫坐在竹叶与岩石之间" />
+                  </div>
+                  <figcaption class="slide-cap">
+                    <div class="slide-cap-row"><h3>熊猫</h3><span class="cap-size">4.0 × 3.2 cm</span></div>
+                    <p>熊猫坐在竹叶之间，黑白分色之外，竹叶与岩面用绿色珐琅收边。</p>
+                  </figcaption>
+                </figure>
+
+                <figure class="slide" data-index="2" aria-hidden="true">
+                  <div class="slide-plate">
+                    <img src="assets/tower/tower.webp" width="1100" height="714" loading="eager"
+                         alt="观光塔纪念品设计效果图：金色塔身立在深色底座上，塔身带蓝色标识" />
+                  </div>
+                  <figcaption class="slide-cap">
+                    <div class="slide-cap-row"><h3>观光塔</h3><span class="cap-size">4.3 × 15.0 cm</span></div>
+                    <p>整套里唯一一件立式造型，通高 15 厘米。蓝色标识与金色塔架形成冷暖对比。</p>
+                  </figcaption>
+                </figure>
+
+                <figure class="slide" data-index="3" aria-hidden="true">
+                  <div class="slide-plate">
+                    <img src="assets/tower/ibis.webp" width="1100" height="733" loading="lazy"
+                         alt="朱鹮纪念品设计效果图：粉白色朱鹮站在青绿色岩座上" />
+                  </div>
+                  <figcaption class="slide-cap">
+                    <div class="slide-cap-row"><h3>朱鹮</h3><span class="cap-size">4.6 × 6.3 cm</span></div>
+                    <p>朱鹮立在青绿色岩座上，白色羽身、朱红面颊与细长冠羽向后收。</p>
+                  </figcaption>
+                </figure>
+
+                <figure class="slide" data-index="4" aria-hidden="true">
+                  <div class="slide-plate">
+                    <img src="assets/tower/monkey.webp" width="1100" height="733" loading="lazy"
+                         alt="金丝猴纪念品设计效果图：金色猴子坐在枝石之间，长尾上卷" />
+                  </div>
+                  <figcaption class="slide-cap">
+                    <div class="slide-cap-row"><h3>金丝猴</h3><span class="cap-size">4.5 × 6.3 cm</span></div>
+                    <p>金丝猴蜷坐在枝石之间，长尾向上卷起，蓝色面部与金色毛发形成对比。</p>
+                  </figcaption>
+                </figure>
+
+                <figure class="slide" data-index="5" aria-hidden="true">
+                  <div class="slide-plate">
+                    <img src="assets/tower/map.webp" width="1100" height="739" loading="lazy"
+                         alt="汉中地图纪念品设计效果图：金色汉中轮廓上有汉江与南端金色花田" />
+                  </div>
+                  <figcaption class="slide-cap">
+                    <div class="slide-cap-row"><h3>汉中地图</h3><span class="cap-size">16.0 × 9.5 × 3.5 cm</span></div>
+                    <p>汉中轮廓压成一块 16 厘米宽的横板，汉江从中穿过，南端铺开一片金色花田。</p>
+                  </figcaption>
+                </figure>
+
+                <figure class="slide" data-index="6" aria-hidden="true">
+                  <div class="slide-plate">
+                    <img src="assets/tower/building.webp" width="1100" height="768" loading="lazy"
+                         alt="古建楼阁纪念品设计效果图：红墙金瓦的重檐楼阁" />
+                  </div>
+                  <figcaption class="slide-cap">
+                    <div class="slide-cap-row"><h3>古建楼阁</h3><span class="cap-size">1.5 × 3.5 cm</span></div>
+                    <p>重檐楼阁，红墙金瓦。整套里最小的一件，宽度只有 1.5 厘米，轮廓仍然完整。</p>
+                  </figcaption>
+                </figure>
+              </div>
+            </div>
+
+            <div class="stage-ruler" id="stageRuler" aria-hidden="true">
+              <span class="ruler-seg"><i></i></span>
+              <span class="ruler-seg"><i></i></span>
+              <span class="ruler-seg"><i></i></span>
+              <span class="ruler-seg"><i></i></span>
+              <span class="ruler-seg"><i></i></span>
+              <span class="ruler-seg"><i></i></span>
+              <span class="ruler-seg"><i></i></span>
+            </div>
+            <p class="stage-hint">
+              <span>尺寸单位 cm</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 产品目录 -->
+    <section class="catalog pad-x" id="catalog" aria-labelledby="catalog-title">
+      <header class="catalog-head">
+        <div>
+          <p class="kicker">CATALOG · 产品目录</p>
+          <h2 id="catalog-title">七款，逐一陈列</h2>
+        </div>
+        <p class="catalog-lead">从 1.5 厘米到 16 厘米，七件排成一张产品目录。尺寸为成品设定，单位 cm。</p>
+      </header>
+
+      <ul class="catalog-grid">
+        <li class="catalog-item">
+          <div class="catalog-img"><img src="assets/tower/yak.webp" width="1100" height="736" loading="lazy" decoding="async" alt="牦牛纪念品设计效果图" /></div>
+          <div class="catalog-meta"><span class="catalog-no">01</span><h3>牦牛</h3><span class="catalog-size">4.5 × 5.1 cm</span></div>
+        </li>
+        <li class="catalog-item">
+          <div class="catalog-img"><img src="assets/tower/panda.webp" width="1100" height="736" loading="lazy" decoding="async" alt="熊猫纪念品设计效果图" /></div>
+          <div class="catalog-meta"><span class="catalog-no">02</span><h3>熊猫</h3><span class="catalog-size">4.0 × 3.2 cm</span></div>
+        </li>
+        <li class="catalog-item">
+          <div class="catalog-img"><img src="assets/tower/tower.webp" width="1100" height="714" loading="lazy" decoding="async" alt="观光塔纪念品设计效果图" /></div>
+          <div class="catalog-meta"><span class="catalog-no">03</span><h3>观光塔</h3><span class="catalog-size">4.3 × 15.0 cm</span></div>
+        </li>
+        <li class="catalog-item">
+          <div class="catalog-img"><img src="assets/tower/ibis.webp" width="1100" height="733" loading="lazy" decoding="async" alt="朱鹮纪念品设计效果图" /></div>
+          <div class="catalog-meta"><span class="catalog-no">04</span><h3>朱鹮</h3><span class="catalog-size">4.6 × 6.3 cm</span></div>
+        </li>
+        <li class="catalog-item">
+          <div class="catalog-img"><img src="assets/tower/monkey.webp" width="1100" height="733" loading="lazy" decoding="async" alt="金丝猴纪念品设计效果图" /></div>
+          <div class="catalog-meta"><span class="catalog-no">05</span><h3>金丝猴</h3><span class="catalog-size">4.5 × 6.3 cm</span></div>
+        </li>
+        <li class="catalog-item">
+          <div class="catalog-img"><img src="assets/tower/map.webp" width="1100" height="739" loading="lazy" decoding="async" alt="汉中地图纪念品设计效果图" /></div>
+          <div class="catalog-meta"><span class="catalog-no">06</span><h3>汉中地图</h3><span class="catalog-size">16.0 × 9.5 × 3.5 cm</span></div>
+        </li>
+        <li class="catalog-item">
+          <div class="catalog-img"><img src="assets/tower/building.webp" width="1100" height="768" loading="lazy" decoding="async" alt="古建楼阁纪念品设计效果图" /></div>
+          <div class="catalog-meta"><span class="catalog-no">07</span><h3>古建楼阁</h3><span class="catalog-size">1.5 × 3.5 cm</span></div>
+        </li>
+        <li class="catalog-design-note">
+          <p class="kicker">NOTE · 说明</p>
+          <p>以上为设计阶段的数字效果图。项目目前停在亚克力打样阶段，未进入量产；打样件实拍见下方「打样实拍」，材质、颜色与表面工艺以打样结果为准。</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 打样实拍：亚克力打样件实物照片 -->
+    <section class="sample pad-x" id="sample" aria-labelledby="sample-title">
+      <header class="sample-head">
+        <div>
+          <p class="kicker">REAL SAMPLE · 亚克力打样</p>
+          <h2 id="sample-title">打样实拍：七件落地</h2>
+        </div>
+        <p class="sample-lead">亚克力打样件的实物照片：一张七款合体，七张单品。轮廓、配色与描边以实拍为准，设计效果图见上。</p>
+      </header>
+
+      <div class="sample-hero">
+        <figure class="sample-hero-fig">
+          <div class="sample-hero-frame">
+            <img src="assets/tower/real/sample-group.webp" width="1080" height="1440" loading="lazy" decoding="async"
+                 alt="亚克力打样实拍：七款纪念品合体立在桌面上" />
+          </div>
+          <figcaption class="sample-hero-cap">
+            <span>PLATE · 实拍</span>
+            <span>七款合体 · 亚克力打样件</span>
+          </figcaption>
+        </figure>
+        <div class="sample-hero-side">
+          <div>
+            <p class="kicker">SAMPLE · 打样</p>
+            <h3>透明亚克力切割，<br />把七款轮廓立起来。</h3>
+          </div>
+          <p>七款按同一套轮廓语言做成亚克力立牌：外沿透明切割留边，画面以印刷还原珐琅配色与暖金描边，底部带插槽底座。实拍在桌面自然光下完成，颜色与通透度以照片为准。</p>
+          <ul class="sample-facts">
+            <li><span>材质</span><div>透明亚克力 · <b class="nw">表面印刷</b></div></li>
+            <li><span>款式</span><div>七款 · <b class="nw">牦牛</b>&nbsp;/ <b class="nw">熊猫</b>&nbsp;/ <b class="nw">观光塔</b>&nbsp;/ <b class="nw">朱鹮</b>&nbsp;/ <b class="nw">金丝猴</b>&nbsp;/ <b class="nw">汉中地图</b>&nbsp;/ <b class="nw">古建楼阁</b></div></li>
+            <li><span>阶段</span><div><b class="nw">打样件实拍</b> · <b class="nw">未进入量产</b></div></li>
+          </ul>
+        </div>
+      </div>
+
+      <ul class="sample-grid">
+        <li class="sample-item">
+          <div class="sample-img"><img src="assets/tower/real/sample-yak.webp" width="1706" height="1280" loading="lazy" decoding="async" alt="牦牛亚克力打样件实拍" /></div>
+          <div class="sample-meta"><span class="sample-no">01</span><h3>牦牛</h3><span class="sample-size">4.5 × 5.1 cm</span></div>
+        </li>
+        <li class="sample-item">
+          <div class="sample-img"><img src="assets/tower/real/sample-panda.webp" width="1706" height="1280" loading="lazy" decoding="async" alt="熊猫亚克力打样件实拍" /></div>
+          <div class="sample-meta"><span class="sample-no">02</span><h3>熊猫</h3><span class="sample-size">4.0 × 3.2 cm</span></div>
+        </li>
+        <li class="sample-item is-portrait">
+          <div class="sample-img"><img src="assets/tower/real/sample-tower.webp" width="1280" height="1706" loading="lazy" decoding="async" alt="观光塔亚克力打样件实拍" /></div>
+          <div class="sample-meta"><span class="sample-no">03</span><h3>观光塔</h3><span class="sample-size">4.3 × 15.0 cm</span></div>
+        </li>
+        <li class="sample-item">
+          <div class="sample-img"><img src="assets/tower/real/sample-ibis.webp" width="1706" height="1280" loading="lazy" decoding="async" alt="朱鹮亚克力打样件实拍" /></div>
+          <div class="sample-meta"><span class="sample-no">04</span><h3>朱鹮</h3><span class="sample-size">4.6 × 6.3 cm</span></div>
+        </li>
+        <li class="sample-item">
+          <div class="sample-img"><img src="assets/tower/real/sample-monkey.webp" width="1706" height="1280" loading="lazy" decoding="async" alt="金丝猴亚克力打样件实拍" /></div>
+          <div class="sample-meta"><span class="sample-no">05</span><h3>金丝猴</h3><span class="sample-size">4.5 × 6.3 cm</span></div>
+        </li>
+        <li class="sample-item">
+          <div class="sample-img"><img src="assets/tower/real/sample-map.webp" width="1706" height="1280" loading="lazy" decoding="async" alt="汉中地图亚克力打样件实拍" /></div>
+          <div class="sample-meta"><span class="sample-no">06</span><h3>汉中地图</h3><span class="sample-size">16.0 × 9.5 × 3.5 cm</span></div>
+        </li>
+        <li class="sample-item">
+          <div class="sample-img"><img src="assets/tower/real/sample-building.webp" width="1706" height="1280" loading="lazy" decoding="async" alt="古建楼阁亚克力打样件实拍" /></div>
+          <div class="sample-meta"><span class="sample-no">07</span><h3>古建楼阁</h3><span class="sample-size">1.5 × 3.5 cm</span></div>
+        </li>
+        <li class="sample-note">
+          <p class="kicker">NOTE · 说明</p>
+          <p>以上为亚克力打样件实拍：透明亚克力切割轮廓，表面印刷还原配色与描边；与量产设定的金属基底、珐琅填色工艺不同。</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 项目说明 -->
+    <section class="notes pad-x" id="notes" aria-labelledby="notes-title">
+      <div class="notes-grid">
+        <div class="notes-copy">
+          <p class="kicker">NOTES · 项目说明</p>
+          <h2 id="notes-title">从元素到定稿</h2>
+          <p>
+            七款主题分别取自高原、秦岭、城市、湿地、山林、地理与古建。牦牛用深色岩座压住重量；
+            熊猫、朱鹮、金丝猴各自带着栖息地的线索；观光塔是整套里唯一一件立式造型；
+            汉中地图把汉中轮廓、汉江与南端的花田收进一块 16 厘米宽的横板；
+            古建楼阁则以 1.5 厘米的宽度收尾。
+          </p>
+          <p>
+            共同的语言是金属基底、珐琅填色和暖金描边。轮廓优先于细节，因为这套设计的最终尺寸很小。
+          </p>
+          <blockquote class="pull-quote">最小的楼阁只有 1.5 厘米宽，轮廓仍然要读得出来。</blockquote>
+          <p>
+            项目在完成七款设计、尺寸设定与产品目录后推进到亚克力打样，随后停在这一阶段，未进入量产。
+            页面里的设计图是数字效果图，上方的打样实拍来自亚克力样件；材质与颜色以打样结果为准。
+          </p>
+        </div>
+
+        <aside class="notes-side" aria-label="项目信息">
+          <div class="note-block">
+            <h3>MY ROLE · 我的工作</h3>
+            <ul class="note-list">
+              <li>前期概念与元素设计：七款主题、构图、配色与产品形态。</li>
+              <li>最终呈现：效果图整理、尺寸标注与产品目录排版。</li>
+              <li>未参与：模具、量产与包装落地。</li>
+            </ul>
+          </div>
+
+          <div class="note-block status-block">
+            <h3>PROJECT STATUS · 项目状态</h3>
+            <p class="status-big">亚克力打样</p>
+            <p class="status-sub">打样阶段 · 未进入量产</p>
+            <p class="status-note">完成设计、尺寸与产品目录后推进至亚克力打样，目前停在这一阶段。页面含设计效果图与亚克力打样实拍。</p>
+          </div>
+
+          <div class="note-block">
+            <h3>IF CONTINUED · 如果继续</h3>
+            <ol class="next-list">
+              <li><span class="next-no">01</span><div><strong>金属打样与表面工艺</strong><p>在亚克力样确认轮廓后，验证金属底色、珐琅填色与描边在不同光线下的表现。</p></div></li>
+              <li><span class="next-no">02</span><div><strong>结构与佩戴方式</strong><p>根据最终厚度确定挂饰、胸针或摆件的五金结构。</p></div></li>
+              <li><span class="next-no">03</span><div><strong>包装与套装</strong><p>七款作为一套的包装、说明卡与礼盒结构。</p></div></li>
+              <li><span class="next-no">04</span><div><strong>目录与展陈</strong><p>把产品目录扩展为线上展示与线下陈列。</p></div></li>
+            </ol>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 返回作品集 -->
+    <div class="back-band pad-x">
+      <a class="back-link" href="index.html#works">
+        <span>← 返回作品集</span>
+        <span class="back-meta">GANYU · 2026</span>
+      </a>
+    </div>
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="site-footer">
+    <span>© 2026 GANYU · 甘宇</span>
+    <a href="https://github.com/2188195028-crypto" target="_blank" rel="noopener">GITHUB ↗</a>
+  </footer>
+
+  <script>
+  /* ============ 七款展示：自动轮播 + 手动选择 + 暂停 ============ */
+  (function () {
+    'use strict';
+
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var tabs = Array.prototype.slice.call(document.querySelectorAll('.set-item'));
+    var slides = Array.prototype.slice.call(document.querySelectorAll('.slide'));
+    var track = document.getElementById('stageTrack');
+    var stage = document.getElementById('stage');
+    var stageNow = document.getElementById('stageNow');
+    var ruler = Array.prototype.slice.call(document.querySelectorAll('.ruler-seg'));
+    var showcase = document.getElementById('set');
+    var setList = document.getElementById('setList');
+    var bodyZone = document.querySelector('.showcase-body');
+    var DURATION = 4500;
+
+    var index = 0;
+    var elapsed = 0;
+    var last = 0;
+    var hoverPaused = false;
+    var focusPaused = false;
+    var inView = false;
+    var started = false;
+
+    /* --- 状态同步 --- */
+    function setActive(i) {
+      i = (i + tabs.length) % tabs.length;
+      index = i;
+
+      tabs.forEach(function (tab, k) {
+        var on = k === i;
+        tab.classList.toggle('is-active', on);
+        tab.setAttribute('aria-selected', on ? 'true' : 'false');
+        tab.tabIndex = on ? 0 : -1;
+      });
+
+      slides.forEach(function (slide, k) {
+        var on = k === i;
+        slide.classList.toggle('is-active', on);
+        slide.setAttribute('aria-hidden', on ? 'false' : 'true');
+      });
+
+      track.style.setProperty('--slide', i);
+      stage.setAttribute('aria-labelledby', tabs[i].id);
+      stageNow.textContent = String(i + 1).padStart(2, '0');
+
+      ruler.forEach(function (seg, k) {
+        var bar = seg.querySelector('i');
+        bar.style.transform = 'scaleX(' + (k < i ? 1 : 0) + ')';
+      });
+
+      elapsed = 0;
+      centerTab();
+    }
+
+    function centerTab() {
+      if (!window.matchMedia('(max-width: 820px)').matches) return;
+      var listRect = setList.getBoundingClientRect();
+      var tabRect = tabs[index].getBoundingClientRect();
+      var delta = (tabRect.left + tabRect.width / 2) - (listRect.left + listRect.width / 2);
+      setList.scrollTo({
+        left: Math.max(0, setList.scrollLeft + delta),
+        behavior: reduce ? 'auto' : 'smooth'
+      });
+    }
+
+    /* --- 自动播放 --- */
+    function tick(now) {
+      if (!last) last = now;
+      var dt = now - last;
+      last = now;
+
+      var playing = !hoverPaused && !focusPaused && inView && !document.hidden;
+      if (playing) {
+        elapsed += dt;
+        var progress = Math.min(elapsed / DURATION, 1);
+        var activeBar = ruler[index].querySelector('i');
+        activeBar.style.transform = 'scaleX(' + progress + ')';
+        if (elapsed >= DURATION) setActive(index + 1);
+      }
+      window.requestAnimationFrame(tick);
+    }
+
+    /* --- 选择 --- */
+    tabs.forEach(function (tab, i) {
+      tab.addEventListener('click', function () {
+        setActive(i);
+      });
+
+      tab.addEventListener('keydown', function (e) {
+        var next = null;
+        if (e.key === 'ArrowDown' || e.key === 'ArrowRight') next = i + 1;
+        else if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') next = i - 1;
+        else if (e.key === 'Home') next = 0;
+        else if (e.key === 'End') next = tabs.length - 1;
+        if (next === null) return;
+        e.preventDefault();
+        var n = (next + tabs.length) % tabs.length;
+        setActive(n);
+        tabs[n].focus();
+      });
+    });
+
+    /* --- 悬停 / 聚焦暂停（触屏不启用悬停暂停） --- */
+    if (window.matchMedia('(hover: hover)').matches) {
+      var stageBox = document.getElementById('stage');
+      [setList, stageBox].forEach(function (el) {
+        el.addEventListener('pointerenter', function () { hoverPaused = true; });
+        el.addEventListener('pointerleave', function () { hoverPaused = false; });
+      });
+    }
+
+    bodyZone.addEventListener('focusin', function () {
+      focusPaused = true;
+    });
+    bodyZone.addEventListener('focusout', function (e) {
+      var next = e.relatedTarget;
+      if (!next || !bodyZone.contains(next)) focusPaused = false;
+    });
+
+    /* --- 进入视口才开始 --- */
+    function startShowcase() {
+      if (started) return;
+      started = true;
+      showcase.classList.add('is-live');
+    }
+
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          inView = entry.isIntersecting;
+          if (entry.isIntersecting) startShowcase();
+        });
+      }, { threshold: 0.22 }).observe(showcase);
+    } else {
+      inView = true;
+      startShowcase();
+    }
+
+    /* 观察器未触发时的兜底：内容不会一直停在隐藏态 */
+    window.setTimeout(startShowcase, 6000);
+
+    /* --- 方向键语义随布局切换 --- */
+    function syncOrientation() {
+      setList.setAttribute('aria-orientation',
+        window.matchMedia('(max-width: 820px)').matches ? 'horizontal' : 'vertical');
+      centerTab();
+    }
+    syncOrientation();
+    window.addEventListener('resize', syncOrientation);
+
+    /* --- 初始化 --- */
+    if (reduce) {
+      startShowcase();
+      showcase.classList.add('is-live');
+    }
+    setActive(0);
+    if (!reduce) window.requestAnimationFrame(tick);
+
+    /* --- 深链接：字体换入后页面高度会变，按最终排版重新对齐 --- */
+    (function () {
+      var hash = window.location.hash;
+      if (!hash || hash === '#top') return;
+      function realign() {
+        var target = document.querySelector(hash);
+        if (target) target.scrollIntoView({ block: 'start' });
+      }
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(realign);
+      } else {
+        window.addEventListener('load', realign);
+      }
+    })();
+  })();
+  </script>
+</body>
+</html>
