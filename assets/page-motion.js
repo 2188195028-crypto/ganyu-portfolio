@@ -77,7 +77,7 @@
   });
 
   /* 只给本作品集内的页面跳转打标记, 外链 / 新标签页 / 同页锚点不参与 */
-  var PAGES = /^(?:index\.html|lgwc\.html|tower\.html|medallion\.html)$/;
+  var PAGES = /^(?:index\.html|lgwc\.html|tower\.html)$/;
 
   document.addEventListener("click", function (event) {
     if (reduce || event.defaultPrevented || event.button !== 0) return;
